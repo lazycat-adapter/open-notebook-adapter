@@ -1,0 +1,26 @@
+version: 2
+source:
+    kind: git
+    version: 1.16.0
+    ref: refs/tags/v1.16.0
+    revision: 556f25b4ee6b84352105ab22d2cef45077a442db
+    tag: v1.16.0
+fingerprint: sha256:cbecb9794f8ef450be0955fbd08dc2edf7f84b396c30c8db4cd4b7a7e2accf9f
+status: packaged
+images:
+    - id: web
+      source_ref: lfnovo/open_notebook:v1-latest@sha256:33243d591ef8eaa8e3c7db30e141b023cd4b9174f75a18b31d30de234a43b5cc
+      source_digest: sha256:33243d591ef8eaa8e3c7db30e141b023cd4b9174f75a18b31d30de234a43b5cc
+      runtime_ref: registry.lazycat.cloud/peter/lfnovo/open_notebook:31f9b02dec11881a
+    - id: surrealdb
+      source_ref: surrealdb/surrealdb@sha256:e5d7387e3727bbe2f7cd6d869e48cd34777272258572ead37c9656b25f745723
+      source_digest: sha256:8d8dabb47b5ab8a6c7f5969003b84a961483205189e72d4ee0af416ac991fd82
+      runtime_ref: registry.lazycat.cloud/peter/surrealdb/surrealdb:98c16c8ba86d5bac
+application:
+    package: cloud.lazycat.app.opennotebook
+    version: 1.16.1
+    lpk_sha256: 426516de40003c407d213e91cf4d83be5b1f95902a91016606ac4163b5414517
+    changelog: |-
+        Upstream 1.16.1
+        - chore(release): 1.16.0 (#1649)
+packaged_at: 2026-12-16T11:07:52.042362552Z
