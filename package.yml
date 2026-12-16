@@ -1,0 +1,15 @@
+author: lfnovo
+description: 隐私优先的开源 NotebookLM 替代品，用于组织笔记本、来源资料与 AI 对话。
+homepage: https://github.com/lfnovo/open-notebook
+license: MIT
+locales:
+    en-US:
+        description: A privacy-focused, open-source NotebookLM alternative for notebooks, sources, and AI chat.
+        name: Open Notebook
+    zh-CN:
+        description: 隐私优先的开源 NotebookLM 替代品，用于组织笔记本、来源资料与 AI 对话。
+        name: Open Notebook
+min_os_version: 1.5.0
+name: Open Notebook
+package: cloud.lazycat.app.opennotebook
+version: 1.16.0
