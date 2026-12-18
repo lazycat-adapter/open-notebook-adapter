@@ -6,7 +6,7 @@ source:
     revision: 556f25b4ee6b84352105ab22d2cef45077a442db
     tag: v1.16.0
 fingerprint: sha256:555af566d93cae2319429f22c0714e9449576a528a50afeb1227d0f06ce12054
-status: submitted
+status: packaged
 images:
     - id: web
       source_ref: lfnovo/open_notebook:v1-latest@sha256:33243d591ef8eaa8e3c7db30e141b023cd4b9174f75a18b31d30de234a43b5cc
@@ -18,8 +18,8 @@ images:
       runtime_ref: registry.lazycat.cloud/peter/surrealdb/surrealdb:98c16c8ba86d5bac
 application:
     package: cloud.lazycat.app.opennotebook
-    version: 1.16.2
-    lpk_sha256: 954984894dec3a503a2e5f576f882227cf239329bfb7209d135e95c609e598f7
+    version: 1.16.3
+    lpk_sha256: c33068055d992c30c4c38b51434b4a6fb6d7dbf72ea9873dc5172d318bbe8ead
     changelog: |-
         Upstream 1.16.2
         **A broad quality release: safer defaults for instances without a password, image descriptions through your own vision model, and more than fifty fixes across sources, search, chat and podcasts. Recommended for everyone.**
@@ -69,7 +69,7 @@ application:
         @shenmuegit (source context and deletion messages, settings refresh, accessible card menus), @harshdazz (Azure credentials from the UI, chat message recovery, upload picker), @kamesprojects (default TTS fallback, podcast errors), @victorzhong0110 (clean 400/409 errors), @phuwishpk (citation ids, `/api` URL handling), @jinchuntan (Ask shortcut, plural counts), @b84330808 (long-source performance, CJK bold), @Mahdi-Hasan (NUL bytes, failed deletes), @Kapozux (zh-CN translation, upload size limit), @DuBearte (incomplete podcast profiles, smoke journey), @David-the-happy-piglet (no automatic write retries, screen-reader names), @AAB20 (Arabic and Turkish READMEs), @DangTAnh (duplicate source warning, auto-assign defaults), @iammanoj807 (Docling vision settings), @CodeAvk (podcast download), @irfanfaraaz (Save as Note), @spydmobile (vector and text search ordering), @DanielMcSheehy (Compose `.env` secrets), @L4XB (job queue defaults), @ChrisSwan (speaker profile lookup), @2204Zero (Ollama embeddings), @kupkoXD (Ask on the Tools Model), @Maverick842 (default transformation prompt), @mvanhorn (stable updated times), @hyeonsang010716 (duplicate notebook links), @wang2-lat (credential dialog on short screens), @ondrejtech (insight previews), @jay23606 (chat composer), @geoffreybyers (proxy timeout), @rafawzc (concurrent retries), @ynaamane (TTS-only voice models), @rumplestilzken (language picker), @ImuSyane (`make status` on macOS), @MannXo (chat docs), @Yi-111-a (provider docs), @sankalp-rajeev (repository cleanup).
 
         And thanks to everyone who reported issues and tested `v1-dev` builds.
-packaged_at: 2026-12-17T03:54:49.569135186Z
+packaged_at: 2026-12-18T06:51:54.518650286Z
 reviews:
     - id: 25579
       source:
